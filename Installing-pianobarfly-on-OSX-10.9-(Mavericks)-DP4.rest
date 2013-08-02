@@ -5,6 +5,7 @@ Install [Homebrew](http://brew.sh)
   Add the following under "def install"
 
 ::
+
   ENV['CC'] = '/usr/bin/gcc'
   ENV['LD'] = '/usr/bin/gcc'
   ENV['CXX'] = '/usr/bin/g++'
