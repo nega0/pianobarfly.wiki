@@ -1,8 +1,6 @@
-## Installing pianobarfly on Cygwin
-
 We had some luck installing pianobarfly on Windows the other night and wanted to share.
 
-### Prerequisites
+## Prerequisites
 
 Beyond the base Cygwin system, you will need to install the following packages
 using the Cygwin installer:
@@ -19,7 +17,7 @@ using the Cygwin installer:
 
 You'll also need to compile a couple of libraries from source.
 
-#### Installing faad
+### Installing faad
 
         wget http://downloads.sourceforge.net/faac/faad2-2.7.tar.gz
         tar xvf faad2-2.7.tar.gz
@@ -29,7 +27,7 @@ You'll also need to compile a couple of libraries from source.
 We're changing the install prefix from the default /usr/local to /usr so that it will
 be easier for libpiano to find the installed libraries.
 
-#### Installing libmad
+### Installing libmad
 
         wget ftp://ftp.mars.org/pub/mpeg/libmad-0.15.1b.tar.gz
         tar xvf libmad-0.15.1b.tar.gz
@@ -63,25 +61,21 @@ Save the following as `/usr/lib/pkgconfig/mad.pc`
 
 Now we can proceed with pianobarfly.
 
-### Installing pianobarfly
+## Installing pianobarfly
 
-#### Check out the source from GitHnd the installed libraries.
+### Check out the source from GitHnd the installed libraries.
 
-#### Installing libmad
+### Installing libmad
 
-        wget ftp://ftp.
-mars.org/pub/mpeg/libmad-0.15.1b.tar.gz
+        wget ftp://ftp.mars.org/pub/mpeg/libmad-0.15.1b.tar.gz
         tar xvf libmad-0.15.1b.tar.gz
 
         cd libmad-0.15.1b
         ./configure --prefix=/usr
 
-Before compiling
- libmad, edit the Makefile in the base directory.  Remove the
-`-fforce-mem` fla
-g from the CFLAGS line of the Makefile (line 129).  Now, continue
-with the buil
-d:
+Before compiling libmad, edit the Makefile in the base directory.  Remove the
+`-fforce-mem` flag from the CFLAGS line of the Makefile (line 129).  Now, continue
+with the build:
 
         make install
 
@@ -94,11 +88,9 @@ pkgconfig/mad.pc`
 
         ## start of mad.pc
         prefix=/usr
-        ex
-ec_prefix=${prefix}
+        exec_prefix=${prefix}
         libdir=${exec_prefix}/lib
-        includedir=${pre
-fix}/include
+        includedir=${prefix}/include
 
         Name: mad
         Description: MPEG audio decoder
@@ -113,15 +105,15 @@ fix}/include
 Now we can proceed with p
 ianobarfly.
 
-### Installing pianobarfly
+## Installing pianobarfly
 
-#### Check out the source from GitH
+### Check out the source from GitH
 ub
 
         git clone https://github.com/ghuntley/pianobarfly.git
         cd pianobarfly
 
-#### Edit the Makefile
+### Edit the Makefile
 
         nano Makefile
 
@@ -132,7 +124,7 @@ Change line 3 from `PREFIX:=/usr/local` to `PREFIX:=usr` and change line 15 from
 
 Run `pianobarfly`, and celebrate!
 
-### Saving login information
+## Saving login information
 Login information is saved in the file `~/.config/pianobarfly/config`. Create
 the file as follows:
 
