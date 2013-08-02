@@ -1,10 +1,12 @@
 Install [Homebrew](http://brew.sh)
 
 * brew edit gmp
+
     Add the following under "def install"
     ENV['CC'] = '/usr/bin/gcc'
     ENV['LD'] = '/usr/bin/gcc'
     ENV['CXX'] = '/usr/bin/g++'
+
 * brew install faad
 * brew install libmad
 * brew install libid3tag
