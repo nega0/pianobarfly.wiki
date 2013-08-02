@@ -63,7 +63,7 @@ Now we can proceed with pianobarfly.
 
 ## Installing pianobarfly
 
-### Check out the source from GitHnd the installed libraries.
+### Check out the source from GitHub and the installed libraries.
 
 ### Installing libmad
 
@@ -79,9 +79,7 @@ with the build:
 
         make install
 
-We also need to create a `mad.pc` file so that pkg
--config will know that libmad
-is installed.
+We also need to create a `mad.pc` file so that pkg-config will know that libmad is installed.
 
 Save the following as `/usr/lib/
 pkgconfig/mad.pc`
@@ -107,8 +105,7 @@ ianobarfly.
 
 ## Installing pianobarfly
 
-### Check out the source from GitH
-ub
+### Check out the source from GitHub
 
         git clone https://github.com/ghuntley/pianobarfly.git
         cd pianobarfly
