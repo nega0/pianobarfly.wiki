@@ -1,3 +1,5 @@
+<sub>This page was originally posted by [@ghost](https://github.com/ghost) as [issue #28](https://github.com/nega0/pianobarfly/issues/28)</sub>
+
 We had some luck installing pianobarfly on Windows the other night and wanted to share.
 
 ## Prerequisites
