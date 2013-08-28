@@ -19,3 +19,5 @@ Install [Homebrew](http://brew.sh)
 * brew install gnutls 
 * brew install libao
 * CC=clang CFLAGS="-O2 -DNDEBUG -I/usr/local/include" LDFLAGS='-L/usr/local/lib' make
+* or
+* CC=clang CFLAGS="-g -pedantic -Wall -Wextra -I/usr/local/include" LDFLAGS='-L/usr/local/lib' make debug
