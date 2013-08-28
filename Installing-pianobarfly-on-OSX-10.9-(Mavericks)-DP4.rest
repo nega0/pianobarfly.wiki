@@ -9,7 +9,7 @@ Install [Homebrew](http://brew.sh)
   ENV['LD'] = '/usr/bin/gcc'
   ENV['CXX'] = '/usr/bin/g++'
 
-* brew install faad
+* brew install faac
 * brew install libmad
 * brew install libid3tag
 * brew install ffmpeg
