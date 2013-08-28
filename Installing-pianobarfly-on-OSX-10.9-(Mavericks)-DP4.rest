@@ -1,8 +1,9 @@
 Install [Homebrew](http://brew.sh)
 
 * brew edit gmp
+::
 
-  Add the following under "def install"
+Add the following under "def install"
 ::
 
   ENV['CC'] = '/usr/bin/gcc'
